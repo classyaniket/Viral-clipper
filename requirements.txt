@@ -1,0 +1,16 @@
+streamlit>=1.51
+yt-dlp>=2024.8.6
+openai-whisper>=20240930
+moviepy>=2.0
+google-generativeai>=0.7.0
+supabase>=2.4.0
+google-api-python-client>=2.130.0
+google-auth-oauthlib>=1.2.0
+google-auth>=2.29.0
+opencv-python>=4.9.0
+mediapipe>=0.10.21
+numpy>=1.26,<3.0
+pyarrow>=14.0
+Pillow>=9.5
+imageio-ffmpeg>=0.4.9
+pandas>=2.0
